@@ -45,7 +45,7 @@ For the raw flux.dat, starting from the "Rad_short_up_avg" column, all subsequen
 - Required for EddyPro to compute fluxes.  
 
 # Data Processing
-## File Format Convert (LoggerNet): Bale
+## LoggerNet->File Format Convert: Bale
 
 A "Bale" is a block of data. Used for dividing large files into smaller ones for easier processing, transfer, and storage (long-term data management and storage-limited projects). Each bale typically contains a fixed time interval of data (e.g., **10 min or 1 hour**).  
 
