@@ -1,4 +1,12 @@
-# Raw Data
+# Instrument
+
+## The memory card and storage of CR5000
+
+The CR5000 was designed with an integrated PCMCIA slot that accepts CompactFlash (CF) memory cards up to 2 GB for stand-alone data collection ([Reference](https://www.campbellsci.com/cr5000)). This capacity was later upgraded to support writing high-frequency time-series data to CF cards, allowing the use of CF cards up to 16 GB with Campbell Scientific CR1000, CR3000, and CR5000 dataloggers ([2012](https://www.campbellsci.com/cr5000)).  
+
+However, in practice, despite supporting CF cards up to 16 GB, the **usable memory space remains limited to 2 GB**. This means that regardless of the card size (> 2 GB), only 2 GB will be available for data storage.
+
+# Data
 
 <a name="Fig_example_ts"></a>
 
