@@ -2,7 +2,7 @@
 
 ![image](https://github.com/user-attachments/assets/d91fc2f1-08dd-4f97-b4a7-052ecf1cb75c)
 
-Fig 1. An example of ts.dat.
+Fig 1. An example of **ts.dat**.
 
 ## The first line of ts.dat
 
