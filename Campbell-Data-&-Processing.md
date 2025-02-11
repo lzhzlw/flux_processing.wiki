@@ -1,13 +1,14 @@
 # Raw Data
 
 <a name="Fig_example_ts"></a>
+
 ![image](https://github.com/user-attachments/assets/d91fc2f1-08dd-4f97-b4a7-052ecf1cb75c)
 
 Fig 1. An example of **ts.dat**.
 
 ## The first line of ts.dat
 
-In the first line of the ts.dat data file [Fig 1](#Fig_example_ts), each field represents different information about the file. Here’s the explanation for each:
+In the first line of the ts.dat data file ([Fig 1](#Fig_example_ts)), each field represents different information about the file. Here’s the explanation for each:
 
 1. "TOA5": Specifies the file format version. TOA5 is a standard output format used by Campbell Scientific.
 2. "12066": This is the serial number or unique identifier of the data logger, representing the specific device.
