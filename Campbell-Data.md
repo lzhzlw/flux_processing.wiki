@@ -14,3 +14,7 @@ In the first line of the ts.dat data file, each field represents different infor
 8. "ts_data": The table name, indicating the type of data in the file. Here, "ts_data" represents the name of the data table or the type of data collected, often related to data type or sampling frequency.
 
 This header line provides essential metadata, helping users or data processing software understand the file’s origin and context for easier interpretation.
+
+An example:
+
+![image](https://github.com/user-attachments/assets/d91fc2f1-08dd-4f97-b4a7-052ecf1cb75c)
