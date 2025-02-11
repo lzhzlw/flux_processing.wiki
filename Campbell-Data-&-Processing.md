@@ -25,6 +25,11 @@ agc: The cleanness of the sensor mirror. It is mostly between 50-60. If it is hi
 
 AGC typically stands for Automatic Gain Control (自动增益控制). It is a parameter in infrared gas analyzers (such as the Li-COR Li-7500 or Li-7200) that indicates the gain level during signal detection. The AGC value can be used to assess the cleanliness of the sensor's optical path. If the AGC value is high (typically exceeding 70% or 80%), it may indicate that the optical path is affected by dust, raindrops, or other contaminants, requiring cleaning. Therefore, AGC is an important quality control indicator used to ensure the accuracy and reliability of flux data.
 
+## The column of raw flux.dat
+
+For the raw flux.dat, starting from the "Rad_short_up_avg" column, all subsequent columns were originally sampled at half-hour, whereas the preceding columns were originally sampled at 10 Hz.
+
+
 ## Difference between flux.dat and ts.dat
 
 **1. Flux Files (flux.dat)**
@@ -42,26 +47,11 @@ AGC typically stands for Automatic Gain Control (自动增益控制). It is a pa
 # Data Processing
 ## File Format Convert (LoggerNet): Bale
 
-a "Bale" is a block of data.  
-
-Used for dividing large files into smaller ones for easier processing, transfer, and storage (long-term data management and storage-limited projects). Each bale typically contains a fixed time interval of data (e.g., **10 min or 1 hour**).  
-
-**Bale based On** determines how data is split, either by time (e.g., daily/hourly) or by record count.  
-
-These settings help **efficiently manage, store, and process data files**.
+A "Bale" is a block of data. Used for dividing large files into smaller ones for easier processing, transfer, and storage (long-term data management and storage-limited projects). Each bale typically contains a fixed time interval of data (e.g., **10 min or 1 hour**).  
 
 ### Why Use Bales?
 
-1. Easier Data Management
-   - Enables faster searches for specific time periods without processing a huge file.  
-
-2. Efficient Data Transfer
-   - Supports resume capability, allowing interrupted transfers to restart from the last successful point.  
-
-3. Minimizes Data Loss Risk 
-   - If one file is corrupted, other data remains intact.  
-   - Easier to recover and reprocess specific data segments.  
-
-4. Faster Data Processing
-   - Smaller files load and process more efficiently, avoiding crashes in software handling large datasets.  
-   - Enables parallel computing, improving performance in big data and climate studies.  
+1. Easier Data Management. Enables faster searches for specific time periods without processing a huge file.  
+2. Efficient Data Transfer. Supports resume capability, allowing interrupted transfers to restart from the last successful point.  
+3. Minimizes Data Loss Risk. If one file is corrupted, other data remains intact. Easier to recover and reprocess specific data segments.  
+4. Faster Data Processing. Smaller files load and process more efficiently, avoiding crashes in software handling large datasets. Enables parallel computing, improving performance in big data and climate studies.  
