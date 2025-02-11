@@ -38,3 +38,30 @@ AGC typically stands for Automatic Gain Control (自动增益控制). It is a pa
 - Includes wind speed, temperature, humidity, and gas concentrations.  
 - Used for flux recalculations, eddy covariance analysis, and turbulence studies.  
 - Required for EddyPro to compute fluxes.  
+
+# Data Processing
+## File Format Convert (LoggerNet): Bale
+
+a "Bale" is a block of data.  
+
+Used for dividing large files into smaller ones for easier processing, transfer, and storage (long-term data management and storage-limited projects). Each bale typically contains a fixed time interval of data (e.g., **10 min or 1 hour**).  
+
+**Bale based On** determines how data is split, either by time (e.g., daily/hourly) or by record count.  
+
+These settings help **efficiently manage, store, and process data files**.
+
+### Why Use Bales?
+
+1. Easier Data Management
+   - Enables faster searches for specific time periods without processing a huge file.  
+
+2. Efficient Data Transfer
+   - Supports resume capability, allowing interrupted transfers to restart from the last successful point.  
+
+3. Minimizes Data Loss Risk 
+   - If one file is corrupted, other data remains intact.  
+   - Easier to recover and reprocess specific data segments.  
+
+4. Faster Data Processing
+   - Smaller files load and process more efficiently, avoiding crashes in software handling large datasets.  
+   - Enables parallel computing, improving performance in big data and climate studies.  
