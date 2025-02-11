@@ -1,0 +1,16 @@
+# Raw Data
+
+## The first line of **ts.dat**
+
+In the first line of the ts.dat data file, each field represents different information about the file. Here’s the explanation for each:
+
+1. "TOA5": Specifies the file format version. TOA5 is a standard output format used by Campbell Scientific.
+2. "12066": This is the serial number or unique identifier of the data logger, representing the specific device.
+3. "CR3000": The model of the data logger, indicating that the data was collected using a CR3000 model.
+4. "12066" (repeated): Usually a repeated device identifier, likely included for formatting consistency.
+5. "CR3000.Std.31": The firmware or operating system version of the logger, showing the specific firmware version used for data collection.
+6. "CPU.CR3": The program file name and path, indicating the control program the logger ran during data collection. This name includes a date (20200817), showing when the program was created or configured.
+7. "50680": The CRC checksum of the program compiled on the logger. This value is used to verify data integrity.
+8. "ts_data": The table name, indicating the type of data in the file. Here, "ts_data" represents the name of the data table or the type of data collected, often related to data type or sampling frequency.
+
+This header line provides essential metadata, helping users or data processing software understand the file’s origin and context for easier interpretation.
