@@ -15,6 +15,6 @@ In the first line of the ts.dat data file, each field represents different infor
 
 This header line provides essential metadata, helping users or data processing software understand the file’s origin and context for easier interpretation.
 
-An example:
-
 ![image](https://github.com/user-attachments/assets/d91fc2f1-08dd-4f97-b4a7-052ecf1cb75c)
+
+Fig 1. An example.
