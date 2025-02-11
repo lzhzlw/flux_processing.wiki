@@ -1,6 +1,10 @@
 # Raw Data
 
-## The first line of **ts.dat**
+![image](https://github.com/user-attachments/assets/d91fc2f1-08dd-4f97-b4a7-052ecf1cb75c)
+
+Fig 1. An example of ts.dat.
+
+## The first line of ts.dat
 
 In the first line of the ts.dat data file, each field represents different information about the file. Here’s the explanation for each:
 
@@ -15,6 +19,8 @@ In the first line of the ts.dat data file, each field represents different infor
 
 This header line provides essential metadata, helping users or data processing software understand the file’s origin and context for easier interpretation.
 
-![image](https://github.com/user-attachments/assets/d91fc2f1-08dd-4f97-b4a7-052ecf1cb75c)
+## "agc" in ts.dat
 
-Fig 1. An example.
+agc: The cleanness of the sensor mirror. It is mostly between 50-60. If it is higher, it may need to be removed. 
+
+AGC typically stands for Automatic Gain Control (自动增益控制). It is a parameter in infrared gas analyzers (such as the Li-COR Li-7500 or Li-7200) that indicates the gain level during signal detection. The AGC value can be used to assess the cleanliness of the sensor's optical path. If the AGC value is high (typically exceeding 70% or 80%), it may indicate that the optical path is affected by dust, raindrops, or other contaminants, requiring cleaning. Therefore, AGC is an important quality control indicator used to ensure the accuracy and reliability of flux data.
