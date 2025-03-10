@@ -4,6 +4,10 @@
 
 **Difference between SC32B and SC932A**
 
+The SC932A is frequently used with a short range modem to communicate across a 4-wire, unconditioned dedicated line. [Source](https://s.campbellsci.com/documents/us/manuals/sc932a.pdf)
+
+The SC32B provides a direct interface between the CS I/O port on a Campbell Scientific datalogger and the RS-232 port on a computer.[Source](https://www.mtncom.net/store-files/spec-sheets/Campbell%20Scientific/On-SiteDataStorageandRetrieval/Direct%20Connect/SC32B%20Optically%20Isolated%20RS-232%20Interface.pdf)
+
 The DB9 RS-232 port is configured as Data Communications Equipment (DCE) for direct cable connection to Data Terminal Equipment (DTE). Most computers are configured as DTE. For connection to DCE devices such as modems, the SC932 or SC932A should be used in place of the SC32B. [Source](https://www.mtncom.net/store-files/spec-sheets/Campbell%20Scientific/On-SiteDataStorageandRetrieval/Direct%20Connect/SC32B%20Optically%20Isolated%20RS-232%20Interface.pdf)
 
 ![image](https://github.com/user-attachments/assets/89fe4ad2-0090-43f3-8d62-663b7a5ff817)
