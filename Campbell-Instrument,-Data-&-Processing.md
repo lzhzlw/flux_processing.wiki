@@ -1,6 +1,10 @@
 # Instrument
 
-## Connection
+## Connection between Datalogger and computer
+
+**Difference between SC32B and SC932A**
+
+The DB9 RS-232 port is configured as Data Communications Equipment (DCE) for direct cable connection to Data Terminal Equipment (DTE). Most computers are configured as DTE. For connection to DCE devices such as modems, the SC932 or SC932A should be used in place of the SC32B.
 
 ![image](https://github.com/user-attachments/assets/89fe4ad2-0090-43f3-8d62-663b7a5ff817)
 
