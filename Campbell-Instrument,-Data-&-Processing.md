@@ -1,5 +1,11 @@
 # Instrument
 
+## Connection
+
+![image](https://github.com/user-attachments/assets/89fe4ad2-0090-43f3-8d62-663b7a5ff817)
+
+SC32B with included 10873 and SC12 cables (other items sold separately) [Source](https://www.campbellsci.com/sc32b)
+
 ## Memory card and storage of CR5000
 
 The CR5000 was designed with an integrated PCMCIA slot that accepts CompactFlash (CF) memory cards up to 2 GB for stand-alone data collection ([Reference](https://www.campbellsci.com/cr5000)). This capacity was later upgraded to support writing high-frequency time-series data to CF cards, allowing the use of CF cards up to 16 GB with Campbell Scientific CR1000, CR3000, and CR5000 dataloggers ([2012](https://s.campbellsci.com/documents/us/technical-papers/write-high-frequency-data-to-cf-cards.pdf)).  
