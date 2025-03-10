@@ -6,6 +6,8 @@
 
 SC32B with included 10873 and SC12 cables (other items sold separately) [Source](https://www.campbellsci.com/sc32b)
 
+Two cables (SC12 CS I/O Data Cable and 10873 Serial Data Cable) are shipped with the SC932A. The SC12 cable connects the SC932A to the data logger, and the 10873 cable connects the SC932A to the RS-232 DCE device. An SC12R-6 cable (purchased separately) may be used instead of the SC12 cable if a longer cable is required. [Source](https://www.campbellsci.com/sc932a)
+
 ## Memory card and storage of CR5000
 
 The CR5000 was designed with an integrated PCMCIA slot that accepts CompactFlash (CF) memory cards up to 2 GB for stand-alone data collection ([Reference](https://www.campbellsci.com/cr5000)). This capacity was later upgraded to support writing high-frequency time-series data to CF cards, allowing the use of CF cards up to 16 GB with Campbell Scientific CR1000, CR3000, and CR5000 dataloggers ([2012](https://s.campbellsci.com/documents/us/technical-papers/write-high-frequency-data-to-cf-cards.pdf)).  
